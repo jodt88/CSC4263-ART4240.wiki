@@ -9,9 +9,13 @@ Our game is called *Innkeeper*. In summary, our game intends to take the idea of
 Team name: KEG: Key Elements of Gaming
 
 Jody Toms...............Captain/Programmer
+
 Christy Henson..........Artist
+
 Gregory Yoes-Favrot.....Sound/Programmer
+
 Ethan Rainey............Story/Programmer
+
 Christopher Schayer...........Lead Programmer
 
 ---
