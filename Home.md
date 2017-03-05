@@ -6,16 +6,17 @@ Our game is called *Innkeeper*. In summary, our game intends to take the idea of
 ---
 
 ## The Team
-Team name...............KEG: Key Elements of Gaming
 
-Jody Toms...............Captain/Programmer
+KEG: Key Elements of Gaming
 
-Christy Henson..........Artist
+> Project Leader/Programmer: Jody Toms 
 
-Gregory Yoes-Favrot.....Sound/Programmer
+> Artist: Christy Henson 
 
-Ethan Rainey............Story/Programmer
+> Sound Design/Programmer: Gregory Yoes-Favrot
 
-Christopher Schayer...........Lead Programmer
+> Story/Programmer: Ethan Rainey 
+
+> Lead Programmer: Christopher Schayer
 
 ---
