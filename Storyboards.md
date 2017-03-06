@@ -1,4 +1,4 @@
-## The Storyboards
+## Storyboards
 
 The first iteration of storyboards can be found [here](https://github.com/jodt88/CSC4263-ART4240/blob/master/storyboard_complete.pdf). Initially, the focus of the game was to pair up adventures seeking quests with villagers who provide the quests. This concept did not rely on a monetary system, but rather a popularity system known as "Renown" that determined the success of the bar. When adventurers completed quests, the renown would increase, but decrease when they failed. The overall concept did not give the player enough control, so was reworked.
 
