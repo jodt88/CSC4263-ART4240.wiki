@@ -4,5 +4,5 @@
 ## Objectives and Goals
 The game begins with very few essentials. The innkeeper's inn provides it's patrons with tables to drink at, beds to sleep in, and quests to complete. Every time a patron get's what they want, revenue is added to the tavern's funds. If a patron doesn't get what they want, the patron will leave the player's inn in favor of their competitor, and the competitor will receive that revenue. The overall goal of the game is to make as much money as possible within the given time frame, while trying to earn more money than their competitor.
 
-## Game-play
+## Gameplay
 The tavern is divided up into three rooms: the main desk area with stools for patrons to wait to be greeted by the innkeeper, the drinking area with tables for patrons to drink at, and a sleeping area with beds for patrons to sleep in. The player must manage their time and money as they go from room to room cleaning up after patrons while tending to incoming patron's needs. Every time a patron drinks at a table or sleeps in a bed, said table or bed is in need of cleaning, which the player must tend to. Patrons who enter the bar will wait for a certain amount of time at a stool, before leaving the bar in favor of their competitor. In order to better accommodate more patrons, the player can purchase upgrades for their inn, such as purchasing more beds/tables/stools.
