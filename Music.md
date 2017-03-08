@@ -5,6 +5,7 @@ The music will be interactive in Innkeeper instead of existing by default in the
 ##Instrumentation:
 
 The instruments (dependent of minstrels) that will be provided as a part of the score are
+
 	+Harpsichord/Piano
 	+Recorder (representing the Flute)
 	+Acoustic Guitar
@@ -22,11 +23,13 @@ Once hired, minstrels will appear in the lobby of the inn the next day. They do 
 
 ##In-Game Effects 
 The five minstrels will offer the following perks:
+
 	+Flutist – Increased patron sleep speed
 	+Lutist – Increased patron drinking speed
 	+Guitarist – Increased bed clean-up time
 	+Bassist – Increased table clean-up time
 	+Upgrade Harpsichord to Piano – Increased profit from patrons by 10%
+
 All of these effects occur by changing a global variable in the game code
 
 (ex: global int bedCleanSpeed = bedCleanSpeed * 1.5)
