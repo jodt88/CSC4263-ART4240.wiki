@@ -3,7 +3,7 @@ Once the opening sequence between the player and the rival innkeeper plays, Day 
 
 "Press ye 'ole arrow key to advance oneself forward." 
 
-The player can exit this pamphlet whenever they choose. Should they wish to view the "Tutorial Pamphlet" again, they can do so via the Pause menu by pressing the [PLACEHOLDER] key.
+The player can exit this pamphlet whenever they choose. Gameplay is paused while the pamphlet is active and begins once the player closes it. Should they wish to view the "Tutorial Pamphlet" again the player may access it via an option within the pause menu.
 
 ## Navigation
 *Innkeeper* will use a* path-finding in order to allow the player point-and-click control of their character. Clicking on a specific location will cause the innkeeper to move to the specified location while navigating around impassable objects. If the player wishes to enter another room, clicking on the doorway to the desired room will result in the player moving toward the doorway, and a transition to the screen associated with the desired room. From there, the player can move about the room just as previously specified.
