@@ -29,3 +29,7 @@ As an example, the upgrades available for tables might be:
 * NEW TABLE - Increases the number of patrons that can drink in the bar.
 * SMOOTHER SURFACES - Increases the rate at which the player can clean tables.
 * MORE MUSIC - Increases the rate at which patrons drink and leave tables.
+
+## Progression
+
+The game is segmented into a series of periods of gameplay presented in game as Days. Each Day in-game will last for ten minutes in real time. As each day passes the rate at which patrons come to the inn increases. It is up to the player to manage their time and make wise purchases in order to handle the influx of patrons in order to beat their competitor.
