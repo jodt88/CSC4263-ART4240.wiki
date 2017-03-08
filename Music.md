@@ -19,7 +19,7 @@ At the end of an in-game day, the player will have the opportunity to hire more 
 
 ##Physical Location and Sound Availability
 
-Once hired, minstrels will appear in the lobby of the inn the next day. They do not move at all. The music can be heard at full volume in the lobby. In the two side rooms (bedroom and drinking room), the volume will decrease slightly to allow the natural ambiance of these rooms to be prevalent (See Audio Effects – Ambiance).
+Once hired, minstrels will appear one of the rooms of the inn based on their function: the flutist and guitarist perform in the bedroom and the lutist and bassist perform in the drinking room while the harpsichord/piano remain in the lobby. They do not move from their places once they have been hired. Each instrument can be heard at full volume in the room in which they are being played. While in a room in which an instrument is not playing, the volume will decrease slightly to mirror this and also allow the natural ambiance of these rooms to be prevalent (See Audio Effects – Ambiance).
 
 ##In-Game Effects 
 The five minstrels will offer the following perks:
