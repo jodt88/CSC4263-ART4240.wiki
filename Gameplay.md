@@ -26,7 +26,7 @@ The value of a patron sleeping in a bed, the value of a patron drinking at a tab
 The revenue earned from running the inn can be used to purchase upgrades to improve the inn. The upgrade store will become available to the player at the start of each day, as to allow changes to be applied to the inn. Each upgrade will have a set cost, and each time an upgrade for a specific item is purchased, the cost for the next upgrade for that specific item is increased. When a player purchases an upgrade for the inn, the cost of the upgrade is deducted from the inn's total revenue. Each time the player accesses the upgrade store, there is no limit to the number of upgrades the player can purchase aside from their revenue and the total number of upgrades available in the store. 
 
 As an example, the upgrades available for tables might be:
-* NEW TABLE - Increases the number of patrons that can drink in the bar.
+* NEW TABLE - Adds another table to the inn providing addition seats for patrons to drink.
 * SMOOTHER SURFACES - Increases the rate at which the player can clean tables.
 * MORE MUSIC - Increases the rate at which patrons drink and leave tables.
 
