@@ -13,5 +13,5 @@ Spawning a patron will occur in the main lobby. A patron will have a specific re
 In order to allow for a more dynamic feel of gameplay the rate at which patrons spawn will vary throughout the 10-min day span. Calculating the rate to spawn the patrons will be done using a normalized curve with offset to shift the time in which a spike can occur. 
 
 ##Inn
-**Resource Availability**
+**Resource Availability**  
 Resources such as beds, tables, and seats will be occupied by patrons as a day progresses. The availability of these resources will be respresented by a boolean flag. The availability of a resource will be set to false upon being utilized by a patron. The resource will still remain unavailable after use, except for chairs in the main lobby. Once the player has tended to the resource, such as cleaning a table after use, it will then become available for another patron to use. 
