@@ -4,13 +4,13 @@
 
 **Introduction**
 
-* [Audience and Content](https://github.com/jodt88/CSC4263-ART4240/wiki/Audience-and-Content)
+* [Inspiration](https://github.com/jodt88/CSC4263-ART4240/wiki/Inspiration)
 
 * [Overall Summary](https://github.com/jodt88/CSC4263-ART4240/wiki/Overall-Summary)
 
-* [Inspiration](https://github.com/jodt88/CSC4263-ART4240/wiki/Inspiration)
-
 * [Storyboards](https://github.com/jodt88/CSC4263-ART4240/wiki/Storyboards)
+
+* [Audience and Content](https://github.com/jodt88/CSC4263-ART4240/wiki/Audience-and-Content)
 
 **Gameplay and Mechanics**
 
