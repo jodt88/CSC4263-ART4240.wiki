@@ -17,3 +17,7 @@
 * [Audio Effects](https://github.com/jodt88/CSC4263-ART4240/wiki/Audio-Effects)
 
 * [Music](https://github.com/jodt88/CSC4263-ART4240/wiki/Music)
+
+**Mechanics and Algorithms**
+
+* [Game Mechanics & Implementations](https://github.com/jodt88/CSC4263-ART4240/wiki/Game-Mechanics-&-Implementations)
