@@ -1,6 +1,6 @@
 # Music
 
-The music will be interactive in Innkeeper instead of existing by default in the background (like in most games.) In-game music will be totally dependent on the minstrels who are present at the inn. As more minstrels are obtained during the game, the score will fill out and the music will grow more rich. Each minstrel will play a different instrument, and each minstrel will affect game play by means of positive in-game effects.
+The music will be interactive in Innkeeper instead of existing by default in the background (like in most games). In-game music will be totally dependent on the minstrels who are present at the inn. As more minstrels are obtained during the game, the score will fill out and the music will grow more rich. Each minstrel will play a different instrument, and each minstrel will affect game play by means of positive in-game effects.
 
 ## Instrumentation
 
@@ -15,7 +15,7 @@ The instruments (dependent of minstrels) that will be provided as a part of the 
 ## Acquiring Minstrels
 
 Upon starting the game, a pianist will be provided at no cost, and will play a harpsichord which pre-exists at the Inn. 
-At the end of an in-game day, the player will have the opportunity to hire more minstrels via the store interface. Minstrels will cost a base amount of gold, and, once hired, cannot leave and do not cost any additional payments (i.e. they are now enslaved to your inn.) Since a pianist is there by default, you can instead upgrade the harpsichord to a piano.
+At the end of an in-game day, the player will have the opportunity to hire more minstrels via the upgrade store. Minstrels will cost a base amount of gold, and once hired, cannot leave and do not cost any additional payments (i.e. they are now enslaved to your inn). Since a pianist is there by default, you can instead upgrade the harpsichord to a piano.
 
 ## Physical Location and Sound Availability
 
