@@ -4,6 +4,8 @@
 
 **Introduction**
 
+* [Audience and Content](https://github.com/jodt88/CSC4263-ART4240/wiki/Audience-and-Content)
+
 * [Overall Summary](https://github.com/jodt88/CSC4263-ART4240/wiki/Overall-Summary)
 
 * [Inspiration](https://github.com/jodt88/CSC4263-ART4240/wiki/Inspiration)
