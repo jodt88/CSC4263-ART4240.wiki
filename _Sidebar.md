@@ -18,6 +18,8 @@
 
 **Auditory and Visual Aesthetics**
 
+* [Visuals](https://github.com/jodt88/CSC4263-ART4240/wiki/Visuals)
+
 * [Audio Effects](https://github.com/jodt88/CSC4263-ART4240/wiki/Audio-Effects)
 
 * [Music](https://github.com/jodt88/CSC4263-ART4240/wiki/Music)
