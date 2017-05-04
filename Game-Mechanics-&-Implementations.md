@@ -17,5 +17,5 @@ The time between each patron spawn will decrease as the player progresses throug
 **Resource Availability**  
 Resources such as beds, tables, and seats will be occupied by patrons as a day progresses. The availability of these resources will be represented by a boolean flag. The availability of a resource will be set to false upon being utilized by a patron. The resource will still remain unavailable after use, except for chairs in the main lobby or positions in the line. Once the player has tended to the resource, such as cleaning a table after use, it will then become available for another patron to use. 
 
-**Line**
-A line was incorporated.
+**Line**  
+Whenever all stools in the main lobby are in use, patrons who have not yet been attended to will form begin to form a line. This is done to avoid any potential race conditions when trying to utilizing a stool. Additionally, implementing a line allows for better utilization of space within the main lobby. 
