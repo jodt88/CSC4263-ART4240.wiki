@@ -1,17 +1,14 @@
 ## General
 
 **Character Movement**  
-The player is movable via the UP, DOWN, LEFT, and RIGHT arrow-keys or the W, A, S, and D keys. Patron movement within the inn will be conducted by determining optimal traversal routes via an A* algorithm. In order to simplify the complexity of the algorithm, in-game characters will not be considered impassable during movement. By doing this, the need to alter a route in order to avoid character collision will be removed. 
+The player is movable via the UP, DOWN, LEFT, and RIGHT arrow-keys or the W, A, S, and D keys. Patron movement within the inn will be conducted by implementing both a resource manager system as well as A* pathfinding. The purpose of the resource manager is to determine where a patron will go based on current availablity of a resource, as well as when he or she can go to said destination if the availability changes, such as waiting in line. The A* algorithm we utilized was developed by Paradox Notion, which served the purpose of determining the most optimal route for the patron to take upon being given a destination. 
 
 ## Patrons
 **Patron Satisfaction**
 The satisfaction of patrons will be represented as a boolean. This value will not change until the patron has successfully completed their request, such as eating or sleeping. Upon leaving the inn the value of the patrons satisfaction will be checked. If the patron remains unsatisfied upon leaving the inn the cash that the player would have earned will instead go to the other inn keeper. 
  
 **Patron Spawning**  
-Spawning a patron will occur in the main lobby. A patron will have a specific request that must be satisfied such as eating or sleeping. The number of patrons that spawn each day will be a fixed value that increases from day to day. The number of patrons that spawn. 
-
-**Patron Spawn Rate**  
-The time between each patron spawn will decrease as the player progresses through the week. Additionally, the amount the time interval is shortened is increased further into the week. 
+Throughout each day in Inn Keeper a set amount of patrons will spawn. Upon being spawned said patron will have a specific request that must be satisfied such as eating or sleeping. As the player progresses through the week the number of patrons that spawn each day will begin to increase as time interval between each patron spawn decreases. Lastly, as the week progresses the amount that the interval decreases from day to day will also decrease.  
 
 ## Inn
 **Resource Availability**  
