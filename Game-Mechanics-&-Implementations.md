@@ -5,10 +5,10 @@ The player is movable via the UP, DOWN, LEFT, and RIGHT arrow-keys or the W, A, 
 
 ## Patrons
 **Patron Satisfaction**
-The satisfaction of patrons will be represented as a boolean. This value will not change until the patron has successfully completed their request, such as eating or sleeping. Upon leaving the inn the value of the patrons satisfaction will be checked. If the patron remains unsatisfied upon leaving the inn the cash that the player would have earned will instead go to the other inn keeper. 
+The satisfaction of patrons will be represented as a boolean. This value will not change until the patron has successfully completed their request, such as eating or sleeping. Upon leaving the inn the value of the patron's satisfaction will be checked. If the patron remains unsatisfied upon leaving the inn the cash that the player would have earned will instead go to the opponent innkeeper. The amount of money that the opponent will get increases as the week progresses.  
  
-**Patron Spawning**  
-Throughout each day in Inn Keeper a set amount of patrons will spawn. Upon being spawned said patron will have a specific request that must be satisfied such as eating or sleeping. As the player progresses through the week the number of patrons that spawn each day will begin to increase as time interval between each patron spawn decreases. Lastly, as the week progresses the amount that the interval decreases from day to day will also decrease.  
+## Spawning Patrons
+Patrons will spawn into the inn based on a fixed timer. Throughout the course of the week, the timer will shorten increasing the rate at which patrons are spawned putting more pressure on the player. At the end of the day, patrons will cease spawning, with those that take longer for their tasks to be completed stopping earlier to ensure that the day won't end while patrons are in the middle of completing their tasks. 
 
 ## Inn
 **Resource Availability**  
